@@ -1,0 +1,371 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Confession ✨</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'DM Sans', sans-serif;
+    background: linear-gradient(135deg, #f9f5ff, #fff6f2, #f2efff);
+    color: #40364c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.card {
+    width: 100%;
+    max-width: 520px;
+    background: rgba(255,255,255,0.88);
+    padding: 38px 28px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 50px rgba(91,70,120,0.12);
+    border: 1px solid rgba(255,255,255,0.9);
+    animation: appear 0.8s ease;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+    color: #715b91;
+    margin-bottom: 18px;
+}
+
+h1 { font-size: 38px; }
+h2 { font-size: 30px; }
+
+p {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    color: #655b6e;
+}
+
+.small {
+    font-size: 13px;
+    color: #9a8ba5;
+}
+
+button {
+    border: none;
+    border-radius: 30px;
+    padding: 13px 25px;
+    font-size: 14px;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.primary {
+    background: #8069a1;
+    color: white;
+    margin-top: 12px;
+    box-shadow: 0 6px 18px rgba(128,105,161,0.2);
+}
+
+.primary:hover {
+    background: #6d568f;
+    transform: translateY(-2px);
+}
+
+.option {
+    display: block;
+    width: 100%;
+    margin: 11px 0;
+    background: #f5f0fb;
+    color: #715b91;
+    border: 1px solid #e8ddf4;
+}
+
+.option:hover {
+    background: #eae0f6;
+}
+
+.option.selected {
+    background: #8069a1;
+    color: white;
+    border-color: #8069a1;
+}
+
+.hidden {
+    display: none;
+}
+
+.letter {
+    text-align: left;
+    background: #fbf9fd;
+    padding: 22px;
+    border-radius: 16px;
+    margin: 20px 0;
+    border: 1px solid #eee7f5;
+}
+
+.letter p {
+    font-size: 14px;
+}
+
+.emoji {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+textarea {
+    width: 100%;
+    min-height: 90px;
+    resize: vertical;
+    padding: 13px;
+    border: 1px solid #e5dced;
+    border-radius: 12px;
+    font-family: inherit;
+    margin: 12px 0;
+    outline: none;
+    background: #fff;
+}
+
+textarea:focus {
+    border-color: #a38abd;
+}
+
+.footer {
+    margin-top: 22px;
+    font-size: 11px;
+    color: #aa9db4;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <!-- SCREEN 1: WELCOME -->
+    <section id="screen1">
+        <div class="emoji">✨</div>
+        <h1>Hey You!</h1>
+        <p>
+            I have something I've wanted to tell you
+            for quite a long time.
+        </p>
+        <p class="small">
+            So, I made this little surprise for you.
+        </p>
+        <button class="primary" onclick="showScreen(2)">
+            Open Your Surprise ✨
+        </button>
+    </section>
+
+
+    <!-- SCREEN 2: SURPRISE -->
+    <section id="screen2" class="hidden">
+        <div class="emoji">🎁</div>
+        <h2>A Little Surprise</h2>
+        <p>
+            Sometimes, there are things we keep in our
+            hearts because finding the right words
+            isn't always easy.
+        </p>
+        <p>
+            Today, I decided to finally put those
+            words into a little message.
+        </p>
+        <button class="primary" onclick="showScreen(3)">
+            Continue 💜
+        </button>
+    </section>
+
+
+    <!-- SCREEN 3: CONFESSION LETTER -->
+    <section id="screen3" class="hidden">
+        <div class="emoji">💌</div>
+        <h2>A Little Confession</h2>
+
+        <div class="letter">
+            <p>Hey You,</p>
+
+            <p>
+                There is something I've wanted to tell you
+                for a long time, but honestly, I never
+                really knew how to say it.
+            </p>
+
+            <p>
+                The truth is, I've liked you since the
+                2nd semester. I don't know exactly how
+                to explain it, but somewhere along the
+                way, you became someone special to me.
+            </p>
+
+            <p>
+                Many times, I thought about telling you,
+                but I couldn't find the right moment or
+                the courage to express what I felt.
+            </p>
+
+            <p>
+                I don't know what you think about me,
+                and I don't want to make things awkward
+                between us. But I didn't want to keep
+                these feelings hidden anymore.
+            </p>
+
+            <p>
+                I like you. Would you like to give us
+                a chance to know each other beyond
+                friendship?
+            </p>
+
+            <p>
+                Whatever your answer is, I'll respect it.
+                Your honesty and comfort matter to me.
+            </p>
+
+            <p>
+                I just wanted you to know how I feel. 💜
+            </p>
+
+            <p>
+                — Vivek
+            </p>
+        </div>
+
+        <button class="primary" onclick="showScreen(4)">
+            One Last Thing...
+        </button>
+    </section>
+
+
+    <!-- SCREEN 4: QUESTION -->
+    <section id="screen4" class="hidden">
+        <div class="emoji">🌷</div>
+        <h2>So, What Do You Think?</h2>
+
+        <p>
+            Take your time. Whatever you feel is okay.
+        </p>
+
+        <button class="option" onclick="selectAnswer('YES', this)">
+            YES 💜
+        </button>
+
+        <button class="option" onclick="selectAnswer('NO', this)">
+            NO
+        </button>
+
+        <button class="option" onclick="selectAnswer('I NEED SOME TIME', this)">
+            I NEED SOME TIME 🌸
+        </button>
+
+        <p id="selectedText" class="small">
+            Please select one option above.
+        </p>
+
+        <textarea id="personalMessage"
+            placeholder="You can also write a little message here (optional)..."></textarea>
+
+        <button class="primary" onclick="sendAnswer()">
+            Submit My Answer 💌
+        </button>
+    </section>
+
+
+    <!-- SCREEN 5: THANK YOU -->
+    <section id="screen5" class="hidden">
+        <div class="emoji">💜</div>
+        <h2>Thank You!</h2>
+
+        <p>
+            Thank you for taking the time to read
+            my feelings and share your answer.
+        </p>
+
+        <p>
+            No matter what your answer is,
+            I genuinely appreciate your honesty.
+        </p>
+
+        <p class="small">
+            Take care and keep smiling. ✨
+        </p>
+    </section>
+
+    <div class="footer">
+        Made with honesty and a little courage ✨
+    </div>
+
+</div>
+
+
+<script>
+const myNumber = "918591889182";
+let selectedAnswer = "";
+
+function showScreen(number) {
+    document.querySelectorAll("section").forEach(section => {
+        section.classList.add("hidden");
+    });
+
+    document.getElementById("screen" + number)
+        .classList.remove("hidden");
+}
+
+function selectAnswer(answer, button) {
+    selectedAnswer = answer;
+
+    document.querySelectorAll(".option").forEach(option => {
+        option.classList.remove("selected");
+    });
+
+    button.classList.add("selected");
+
+    document.getElementById("selectedText").textContent =
+        "Your selected answer: " + answer;
+}
+
+function sendAnswer() {
+    if (!selectedAnswer) {
+        alert("Please select an answer first.");
+        return;
+    }
+
+    const personalMessage =
+        document.getElementById("personalMessage").value.trim();
+
+    let message =
+        "Hi! I visited your surprise website.\n\n" +
+        "My answer is: " + selectedAnswer;
+
+    if (personalMessage) {
+        message += "\n\nMy message:\n" + personalMessage;
+    }
+
+    const whatsappURL =
+        "https://wa.me/" + myNumber +
+        "?text=" + encodeURIComponent(message);
+
+    window.open(whatsappURL, "_blank");
+
+    showScreen(5);
+}
+</script>
+
+</body>
+</html>
